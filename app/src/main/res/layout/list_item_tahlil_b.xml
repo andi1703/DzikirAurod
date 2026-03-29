@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cvListTahlilB"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="5dp"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/bg_circle"
+                android:gravity="center">
+
+                <TextView
+                    android:id="@+id/tv_IdTahlilB"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1"
+                    android:textColor="@android:color/white"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv_ArabTahlilB"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="5dp"
+                android:fontFamily="@font/misbah"
+                android:lineSpacingExtra="5pt"
+                android:text="اَلْفَاتِحَةَ اِلىٰ حَضْرَةِ النَّبِيِّ ﷺ وَعَلىٰ آلِهِ وَاَصْحَابِهِ وَذُرِّيَّاتِهِ وَاَهْلِ بَيْتِهِ الْكِرَامِ , وَاِلىٰ حَضْرَةِ الْحَبِيْبِ  عَلِيِّ بْنِ مُحَمَّدِ بْنِ حُسَيْنِ اَلْحَبْشِى رَحِمَهُ اللهُ تَعَالىٰ, وَاِلىٰ حَضْرَةِ  سَيِّدِ سَيفْ عَلْوِيْ بْنِ مُحَمَّدْ مِصْبَاحِ بْنِ مُحَمَّدْ عَلِيْ حَسَنِ بْنِ أَحْمَدْ زَكَرِيَّا بْنِ مُحَمَّدْ شَرِيفْ أَنَّ اللهَ يَتَغَشَّاهُمْ بِالرَّحْمَةِ وَالْمَغْفِرَةِ لَنَا وَلَهُمُ الْفَاتِحَةُ....."
+                android:textColor="@android:color/black"
+                android:textSize="23sp" />
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

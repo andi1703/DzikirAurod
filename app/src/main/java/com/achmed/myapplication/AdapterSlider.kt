@@ -1,0 +1,58 @@
+package com.achmed.myapplication
+
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.recyclerview.widget.RecyclerView
+import androidx.viewpager.widget.ViewPager
+import androidx.viewpager2.widget.ViewPager2
+import com.google.android.material.slider.Slider
+import com.makeramen.roundedimageview.RoundedImageView
+
+class AdapterSlider internal constructor(
+    sliderItems: MutableList<SliderItem>,
+    viewPager2: ViewPager2
+): RecyclerView.Adapter<AdapterSlider.SliderViewHolder>(){
+
+    private val sliderItems : List<SliderItem>
+    private val viewPager2 : ViewPager2
+
+
+    init {
+        this.sliderItems = sliderItems
+        this.viewPager2 = viewPager2
+    }
+
+    class SliderViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
+        private val imageView: RoundedImageView = itemView.findViewById(R.id.IklanKajianSlide)
+    fun image(sliderItem: SliderItem) {
+        imageView.setImageResource(sliderItem.image)
+         }
+    }
+
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): SliderViewHolder {
+        return SliderViewHolder(
+            LayoutInflater.from(parent.context).inflate(
+                R.layout.slide_iklan_kajian,
+                parent,
+                false
+            )
+        )
+    }
+
+    override fun onBindViewHolder(holder: SliderViewHolder, position: Int) {
+        holder.image(sliderItems[position])
+        if (position == sliderItems.size - 2) {
+            viewPager2.post(runnable)
+        }
+    }
+
+    override fun getItemCount(): Int {
+       return sliderItems.size
+    }
+
+    private val runnable = Runnable {
+        sliderItems.addAll(sliderItems)
+        notifyDataSetChanged()
+    }
+}

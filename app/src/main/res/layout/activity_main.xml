@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/mobilele"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:id="@+id/arbdosidah"
+        android:layout_width="match_parent"
+        android:layout_height="385dp"
+        android:layout_marginTop="5dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/arbqosidahh"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:fontFamily="@font/asuls"
+            android:layout_marginTop="180dp"
+            android:text="مجموعة الأوراد "
+            android:textColor="@android:color/white"
+            android:textSize="30sp" />
+
+        <TextView
+            android:id="@+id/ju"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/asuls"
+            android:text=" سَيِّدْ سَيفْ عَلْوِيْ "
+            android:textColor="@android:color/white"
+            android:textSize="30sp" />
+
+        <!--
+        <ImageView
+            android:layout_width="316dp"
+            android:layout_height="236dp"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="46dp"
+            android:layout_marginTop="193dp"
+            android:layout_marginEnd="49dp"
+            android:layout_marginBottom="-24dp"
+            android:padding="10dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/sayyid" />
+        -->
+    </LinearLayout>
+    <!--
+        <androidx.viewpager.widget.ViewPager
+            android:id="@+id/idViewPager"
+            android:layout_width="368dp"
+            android:layout_height="96dp"
+            android:layout_centerInParent="true"
+            android:layout_gravity="center"
+            android:layout_margin="10dp" />
+        -->
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="8.0dip">
+
+                <RelativeLayout
+                    android:id="@+id/relatifDzikir"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:layout_weight="0.50"
+                    android:background="?attr/selectableItemBackground"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/dzikirSholat"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_centerHorizontal="true"
+                        android:src="@drawable/dzikir" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/dzikirSholat"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center"
+                        android:text="Dzikir dan Do'a"
+                        android:textColor="#FFFFFF"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/relatifRotib"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:layout_weight="0.50"
+                    android:background="?attr/selectableItemBackground"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/rotib"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_centerHorizontal="true"
+                        android:src="@drawable/rotib" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/rotib"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center"
+                        android:text="Rotib Al-Athos"
+                        android:textColor="#FFFFFF"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/relatifTahlil"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:layout_weight="0.50"
+                    android:background="?attr/selectableItemBackground"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/tahlil"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_centerHorizontal="true"
+                        android:src="@drawable/tahlil" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/tahlil"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center"
+                        android:text="Tahlil"
+                        android:textColor="#FFFFFF"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/relatifkhawajagan"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:layout_weight="0.50"
+                    android:background="?attr/selectableItemBackground"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/khwajagan"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_centerHorizontal="true"
+                        android:src="@drawable/khwajagan" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/khwajagan"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center"
+                        android:text="Khatm Khwajagan"
+                        android:textColor="#FFFFFF"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+
+                </RelativeLayout>
+
+            </LinearLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:gravity="center">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="100dp"
+                    android:padding="8.0dip"
+                    android:orientation="horizontal">
+
+                    <RelativeLayout
+                        android:id="@+id/relatifBurdah"
+                        android:layout_width="match_parent"
+                        android:layout_height="70dp"
+                        android:layout_weight="0.50"
+                        android:background="?attr/selectableItemBackground"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:id="@+id/burdah"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_centerHorizontal="true"
+                            android:src="@drawable/sholawat" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/burdah"
+                            android:layout_marginTop="10dp"
+                            android:gravity="center"
+                            android:text="Qosidah Burdah"
+                            android:textColor="#FFFFFF"
+                            android:textSize="10sp"
+                            android:textStyle="bold" />
+
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/relatifMaulid"
+                        android:layout_width="match_parent"
+                        android:layout_height="70dp"
+                        android:layout_weight="0.50"
+                        android:background="?attr/selectableItemBackground"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:id="@+id/maulid"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_centerHorizontal="true"
+                            android:src="@drawable/maulid" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/maulid"
+                            android:layout_marginTop="10dp"
+                            android:gravity="center"
+                            android:text="Simtudduror"
+                            android:textColor="#FFFFFF"
+                            android:textSize="10sp"
+                            android:textStyle="bold" />
+
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/relatifManaqib"
+                        android:layout_width="match_parent"
+                        android:layout_height="70dp"
+                        android:layout_weight="0.50"
+                        android:background="?attr/selectableItemBackground"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:id="@+id/manaqib"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_centerHorizontal="true"
+                            android:src="@drawable/manaqib" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/manaqib"
+                            android:layout_marginTop="10dp"
+                            android:gravity="center"
+                            android:text="Jawahirul Ma'ani"
+                            android:textColor="#FFFFFF"
+                            android:textSize="10sp"
+                            android:textStyle="bold" />
+
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/relatifTasbih"
+                        android:layout_width="match_parent"
+                        android:layout_height="70dp"
+                        android:layout_weight="0.50"
+                        android:background="?attr/selectableItemBackground"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:id="@+id/sholawat"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_centerHorizontal="true"
+                            android:src="@drawable/wirid" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/sholawat"
+                            android:layout_marginTop="10dp"
+                            android:gravity="center"
+                            android:text="Tasbih"
+                            android:textColor="#FFFFFF"
+                            android:textSize="10dp"
+                            android:textStyle="bold" />
+
+                    </RelativeLayout>
+
+                </LinearLayout>
+
+            </RelativeLayout>
+
+        </RelativeLayout>
+
+    </ScrollView>
+
+    <!--
+    <TextView
+       android:id="@+id/txte"
+       android:layout_width="403dp"
+       android:layout_height="wrap_content"
+       android:layout_marginBottom="5dp"
+       android:layout_marginStart="20dp"
+       android:text="Sayyid Seif Alwi Info"
+       android:textColor="#FFFFFF"
+       android:textSize="14dp" />
+    -->
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/IklanKajian"
+        android:layout_width="match_parent"
+        android:layout_height="148dp"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp" />
+
+   </LinearLayout>
